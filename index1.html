@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Sophistiqué</title>
+    <link rel="stylesheet" href="sophistiqué.css">
+</head>
+<body oncontextmenu="return false;">
+
+    <div id="menu-overlay" class="overlay"></div>
+
+    <header class="main-header">
+        <div class="nav-container">
+            <div class="trigger" id="sidebar-trigger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </div>
+            <h1 class="brand-name">SOPHISTIQUÉ</h1>
+        </div>
+
+        <div class="media-links">
+            <div class="thumb-action"><a href="https://www.instagram.com/sophistique_esteticaebeleza?igsh=MWN1cnRreHNtNmdkOA=="><img src="https://i.ibb.co/dwsnqKZJ/IMG-20260331-231926.webp"></a></div>
+            <div class="thumb-action"><a href="https://www.instagram.com/hairneidereis?igsh=MTQ3czB5MjVxZHo1NA=="><img src="https://i.ibb.co/dwcnN4N7/IMG-20260331-230831.webp"></a></div>
+        </div>
+    </header>
+
+    <aside class="sidebar" id="sidebar-menu">
+        <div class="sidebar-header">EQUIPE</div>
+        <nav>
+            <ul id="lista-equipe">
+                <li>Neide</li>
+                <li>Barbara</li>
+                <li>Giovana</li>
+                <li>Sandra</li>
+                <li>Andrel</li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="app-content">
+        <section class="card-status">
+            <button class="action-btn-primary" id="btn-clock-in">REGISTRAR CHEGADA</button>
+            <div class="timestamp-display">
+                <p>Status: <span id="label-arrival">--:--:--</span></p>
+                <p>Entrada: <span>22:30</span></p>
+            </div>
+        </section>
+
+        <section class="card-records">
+            <div class="record-head"><span>CLIENTE</span><span>VALOR</span></div>
+            <div class="record-row">
+                <input type="text" placeholder="Nome..." id="field-customer">
+                <input type="text" placeholder="0,00" id="field-amount">
+            </div>
+            <div id="status-msg" class="status-mensagem"></div>
+            <button class="action-btn-secondary" id="btn-commit">SALVAR REGISTRO</button>
+        </section>
+
+        <section class="card-historico">
+            <div class="hist-header">HISTÓRICO DIREITO</div>
+            <div id="lista-historico" class="lista-itens"></div>
+            <div class="total-box">TOTAL: <span id="valor-total-dia">R$ 0,00</span></div>
+        </section>
+    </main>
+
+    <script src="sophistiqué.js"></script>
+</body>
+</html>
